@@ -1,0 +1,12 @@
+/Users/badhe/projects/RefineryAgent/src/RefineryAgent.Core/bin/Debug/net10.0/RefineryAgent.Core.deps.json
+/Users/badhe/projects/RefineryAgent/src/RefineryAgent.Core/bin/Debug/net10.0/RefineryAgent.Core.dll
+/Users/badhe/projects/RefineryAgent/src/RefineryAgent.Core/bin/Debug/net10.0/RefineryAgent.Core.pdb
+/Users/badhe/projects/RefineryAgent/src/RefineryAgent.Core/obj/Debug/net10.0/RefineryAgent.Core.csproj.AssemblyReference.cache
+/Users/badhe/projects/RefineryAgent/src/RefineryAgent.Core/obj/Debug/net10.0/RefineryAgent.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/badhe/projects/RefineryAgent/src/RefineryAgent.Core/obj/Debug/net10.0/RefineryAgent.Core.AssemblyInfoInputs.cache
+/Users/badhe/projects/RefineryAgent/src/RefineryAgent.Core/obj/Debug/net10.0/RefineryAgent.Core.AssemblyInfo.cs
+/Users/badhe/projects/RefineryAgent/src/RefineryAgent.Core/obj/Debug/net10.0/RefineryAgent.Core.csproj.CoreCompileInputs.cache
+/Users/badhe/projects/RefineryAgent/src/RefineryAgent.Core/obj/Debug/net10.0/RefineryAgent.Core.dll
+/Users/badhe/projects/RefineryAgent/src/RefineryAgent.Core/obj/Debug/net10.0/refint/RefineryAgent.Core.dll
+/Users/badhe/projects/RefineryAgent/src/RefineryAgent.Core/obj/Debug/net10.0/RefineryAgent.Core.pdb
+/Users/badhe/projects/RefineryAgent/src/RefineryAgent.Core/obj/Debug/net10.0/ref/RefineryAgent.Core.dll

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RefineryAgent.Core/RefineryAgent.Core.csproj" />
+    <Project Path="src/RefineryAgent.Infrastructure/RefineryAgent.Infrastructure.csproj" />
+    <Project Path="src/RefineryAgent.Cli/RefineryAgent.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RefineryAgent.Core.Tests/RefineryAgent.Core.Tests.csproj" />
+  </Folder>
+</Solution>

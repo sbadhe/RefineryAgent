@@ -1,0 +1,72 @@
+[
+  {
+    "id": "Q1",
+    "label": "[Q1 - REQ-1]",
+    "question": "Which identifier does the user enter to request a reset (email only, username, or either), and what message is shown if no matching account exists?",
+    "isResolved": true,
+    "answers": ["email only, username, or either"]
+  },
+  {
+    "id": "Q2",
+    "label": "[Q2 - REQ-2]",
+    "question": "What is the maximum acceptable delay for the reset email to be sent, e.g. within 30 seconds for 95% of requests?",
+    "isResolved": true,
+    "answers": ["90%"]
+  },
+  {
+    "id": "Q3",
+    "label": "[Q3 - REQ-2]",
+    "question": "What should happen if the email provider fails or the message bounces \u2014 retry, show an error, or notify support?",
+    "isResolved": true,
+    "answers": ["Display an error message"]
+  },
+  {
+    "id": "Q4",
+    "label": "[Q4 - REQ-3]",
+    "question": "What should the user see and be able to do when clicking an expired or already-used reset link?",
+    "isResolved": true,
+    "answers": ["Success"]
+  },
+  {
+    "id": "Q5",
+    "label": "[Q5 - REQ-3]",
+    "question": "Is a reset link single-use, and does issuing a new link immediately invalidate any previous links?",
+    "isResolved": true,
+    "answers": ["Within 60 seconds for 95% of requests."]
+  },
+  {
+    "id": "Q6",
+    "label": "[Q6 - REQ-4]",
+    "question": "What exact password rules apply (e.g. minimum 12 characters, mix of character types, blocked against a known-breached password list)?",
+    "isResolved": true,
+    "answers": ["Follow the platform password policy."]
+  },
+  {
+    "id": "Q7",
+    "label": "[Q7 - REQ-4]",
+    "question": "What should the system show or do when the new password does not meet the rules (inline error, number of allowed retries)?",
+    "isResolved": true,
+    "answers": ["a well define specific error message"]
+  },
+  {
+    "id": "Q8",
+    "label": "[Q8 - REQ-5]",
+    "question": "Which admin role can view reset activity, and in which system or screen is it shown?",
+    "isResolved": true,
+    "answers": ["Admin"]
+  },
+  {
+    "id": "Q9",
+    "label": "[Q9 - REQ-5]",
+    "question": "Which fields (e.g. user, timestamp, IP, success/failure) and what history period must the reset activity view include?",
+    "isResolved": true,
+    "answers": ["user"]
+  },
+  {
+    "id": "Q10",
+    "label": "[Q10 - REQ-5]",
+    "question": "What concrete outcome counts as passing for this requirement, e.g. \u0027admin opens the audit page and sees all reset attempts from the last 90 days\u0027?",
+    "isResolved": true,
+    "answers": ["admin opens the audit page"]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "search_architecture_docs",
+  "description": "Search the team's architecture documentation (platform principles, service designs, feature designs) by keywords. Returns up to 8 hits, each with an id (format DOC:name, e.g. DOC:identity-service), a title and a short snippet. Use this FIRST to find which documents are relevant to the epic. Search several times with different terms: the business capability (e.g. 'password reset'), likely services (e.g. 'identity', 'notification'), and technical terms (e.g. 'token', 'email', 'audit'). An empty result means nothing matched those words - try other words; it is not an error. This tool returns snippets only: call read_architecture_doc with an id to read the full document.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "2 to 6 keywords, e.g. 'password reset token'. Not a full sentence."
+      },
+      "max_results": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 8,
+        "description": "How many hits to return. Default 8."
+      }
+    },
+    "required": ["query"]
+  }
+}

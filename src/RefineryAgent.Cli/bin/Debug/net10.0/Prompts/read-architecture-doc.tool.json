@@ -1,0 +1,14 @@
+{
+  "name": "read_architecture_doc",
+  "description": "Read the full text of ONE architecture document by its id. Use this when a search hit looks relevant and you need its details - rules, limits, events, responsibilities - to make or justify a design decision. Documents point to related documents as 'See DOC:...'; read those when they matter for the epic. Very long documents are trimmed and the text says so. Only use ids returned by search_architecture_docs or found in 'See DOC:...' links: never guess an id. An unknown id returns an error.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "description": "Document id exactly as returned by search, e.g. DOC:identity-service"
+      }
+    },
+    "required": ["id"]
+  }
+}

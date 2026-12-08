@@ -1,0 +1,48 @@
+{
+  "name": "submit_solution_design",
+  "description": "Submit the final solution design. Call this exactly once, after your research is complete; do not write the design as plain text. Every decision needs at least one source, written as an exact id: a requirement id from the epic (e.g. REQ-2), a question label exactly as given in the brief (e.g. [Q1 - REQ-2]), or the id of a document you READ with read_architecture_doc in this conversation (e.g. DOC:identity-service). Documents you only saw in search results do not count. Anything the requirements, answers and documents do not cover goes into risks as an open point, not into a decision. If the design is rejected, the reasons are returned: fix only those problems and call this tool again.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "summary": {
+        "type": "string",
+        "description": "3 to 6 sentences: what will be built, and on which existing services."
+      },
+      "components": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "One entry per component: 'Name - role in this epic (New | Extend | Reuse | Config)'."
+      },
+      "decisions": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 8,
+        "items": {
+          "type": "object",
+          "properties": {
+            "title": { "type": "string" },
+            "decision": { "type": "string", "description": "What we will do, 1 to 3 sentences." },
+            "rationale": { "type": "string", "description": "Why, 1 to 3 sentences." },
+            "sources": {
+              "type": "array",
+              "minItems": 1,
+              "items": { "type": "string" },
+              "description": "Exact ids only, e.g. [\"REQ-2\", \"[Q1 - REQ-2]\", \"DOC:notification-service\"]."
+            }
+          },
+          "required": ["title", "decision", "rationale", "sources"]
+        }
+      },
+      "mermaid_diagram": {
+        "type": "string",
+        "description": "Mermaid source only, without ``` fences. A sequenceDiagram or flowchart."
+      },
+      "risks": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Risks and open points, one per entry."
+      }
+    },
+    "required": ["summary", "components", "decisions", "mermaid_diagram", "risks"]
+  }
+}

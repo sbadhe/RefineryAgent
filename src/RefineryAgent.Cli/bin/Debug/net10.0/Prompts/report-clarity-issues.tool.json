@@ -1,0 +1,23 @@
+{
+  "name": "report_clarity_issues",
+  "description": "Report every unclear requirement found in the epic, one entry per problem. Return an empty list if all requirements are clear.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "issues": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "requirement_id": { "type": "string", "description": "e.g. REQ-2" },
+            "criterion":      { "type": "string", "enum": ["C1", "C2", "C3", "C4", "C5"] },
+            "problem":        { "type": "string", "description": "What is unclear, in one sentence" },
+            "question":       { "type": "string", "description": "One question for the product owner" }
+          },
+          "required": ["requirement_id", "criterion", "problem", "question"]
+        }
+      }
+    },
+    "required": ["issues"]
+  }
+}
